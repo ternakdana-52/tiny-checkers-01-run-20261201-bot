@@ -12,7 +12,7 @@ for q in range(32):
   if 0<=x<8 and 0<=y<8:
    S[q*4+d]=x*4+(y>>1);X,Y=x+a,y+b
    if 0<=X<8 and 0<=Y<8:J[q*4+d]=X*4+(Y>>1)
-V=175;M=100000
+V,M=175,100000
 def G(B,W,K,d):
  us=(B,W)[d];th=(W,B)[d];oc=B|W;v=[];w=[];a,b=(0,2)if d==0 else(2,4);m=us
  while m:
