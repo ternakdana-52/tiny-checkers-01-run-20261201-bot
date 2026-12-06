@@ -1,4 +1,4 @@
-# 4KB checkers: alpha-beta + TT.
+# 4KB checkers: alpha-beta, TT, PVS + LMR.
 import json,os,urllib.request as u
 E=os.environ["MAKEFUN_ENV_URL"]
 T='1:6:2221377469958<<9=@@<ABBB2221,25/285/28;58>;55;>85;82/582/52,'
